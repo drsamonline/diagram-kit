@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="diagram-kit: text to SVG for flow, mindmap, ER and sequence diagrams">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1f26"/><stop offset="1" stop-color="#12333d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" fill="url(#g)"/>
+  <rect x="0" y="0" width="1200" height="320" fill="none" stroke="#1f4b57" stroke-width="2"/>
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#eaf4f4">
+    <text x="64" y="106" font-size="58" font-weight="700">diagram-kit</text>
+    <text x="64" y="158" font-size="25" fill="#9fc4c4">Text in the repository, SVG in the document</text>
+    <text x="64" y="198" font-size="20" fill="#6f9a9a">flow · mindmap · er · sequence — zero dependencies, deterministic bytes</text>
+  </g>
+  <g stroke="#7fd1c8" stroke-width="2" fill="#12333d">
+    <rect x="66" y="230" width="120" height="44" rx="7"/><text x="126" y="258" font-size="15" fill="#eaf4f4" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">a -&gt; b</text>
+    <rect x="246" y="230" width="120" height="44" rx="7"/><text x="306" y="258" font-size="15" fill="#eaf4f4" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">  child</text>
+    <rect x="426" y="230" width="120" height="44" rx="7"/><text x="486" y="258" font-size="15" fill="#eaf4f4" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">A ||--o{ B</text>
+    <rect x="606" y="230" width="140" height="44" rx="7"/><text x="676" y="258" font-size="15" fill="#eaf4f4" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">A -&gt; B : hi</text>
+  </g>
+  <g stroke="#5c8894" stroke-width="2" marker-end="url(#a)">
+    <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#5c8894"/></marker></defs>
+    <line x1="186" y1="252" x2="242" y2="252"/><line x1="366" y1="252" x2="422" y2="252"/><line x1="546" y1="252" x2="602" y2="252"/>
+  </g>
+  <text x="64" y="300" font-size="16" fill="#7fb2b2" font-family="ui-monospace, Menlo, monospace">node cli.js flow.diagram -o flow.svg</text>
+</svg>

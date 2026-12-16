@@ -1,0 +1,9 @@
+flow
+a [Receive order]
+b {Stock available?}
+a -> b
+b -> c [Allocate batch] : yes
+b -> d [Back-order] : no
+c -> e [Dispense]
+d -> e
+e -> b : restock

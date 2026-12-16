@@ -1,0 +1,5 @@
+sequence
+Reception -> Doctor : case no
+Doctor -> Pharmacy : prescription
+Pharmacy -> Doctor : dispensed
+Doctor -> Reception : closed

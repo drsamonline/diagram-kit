@@ -1,0 +1,4 @@
+er
+Patient { id PK, name, dob }
+Visit { id PK, patient_id FK, date }
+Patient ||--o{ Visit : attends
