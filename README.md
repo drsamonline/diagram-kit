@@ -2,7 +2,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="diagram-kit: text in the repository, SVG in the document — flow, mindmap, er and sequence, zero dependencies." width="100%">
+  <img src="assets/readme/card.svg" alt="diagram-kit: Offline-first, open source - no account, no telemetry." width="100%">
 </p>
 <!-- visual:end -->
 
